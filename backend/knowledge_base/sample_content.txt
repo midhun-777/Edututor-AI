@@ -1,0 +1,4 @@
+
+Mathematics: Algebra is the study of mathematical symbols and the rules for manipulating these symbols.
+Science: Physics is the natural science that studies matter, its fundamental constituents, its motion and behavior through space and time.
+Programming: Python is an interpreted, high-level, general-purpose programming language.
